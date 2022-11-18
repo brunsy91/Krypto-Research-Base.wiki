@@ -1,0 +1,1 @@
+Um eine Bitmex CSV-Datei richtig konvertieren zu können müssen folgende Kriterien erfüllt sein. Als erstes[https://www.bitmex.com/app/futuresGuide#Contract-Summary](https://www.bitmex.com/app/futuresGuide#Contract-Summary)
